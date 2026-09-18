@@ -1,71 +1,75 @@
 # Hi, I'm Adnan Khan 👋
 
-🎓 **BS Information Technology Student** | Graduating 2027  
-🔐 **Aspiring Cybersecurity Analyst** | Future CISO  
-💻 **Full Stack Developer** | Google-Certified in Cybersecurity  
+**Shopify, WooCommerce & Next.js developer.** I build and look after fast, secure websites that help ecommerce and health brands sell more, around the clock.
+
+🌐 [adnanktechs.com](https://adnanktechs.com) · 🌍 Working with clients in Australia, Saudi Arabia, the UAE, the UK and the US · 🔐 Google-certified in cybersecurity
 
 ---
 
-## About Me
-I am Adnan Khan, a highly motivated and results-driven BS Information Technology student, ranked in the **top 1%** of my class.  
-My academic journey blends a strong technical foundation with leadership experience, having led multiple successful projects from concept to deployment.
-
-With a passion for **Cybersecurity** and **Full Stack Development**, I combine creativity, problem-solving, and critical thinking to design solutions that are not only functional but secure.  
-My technical expertise spans HTML, CSS, JavaScript, Python, C++, PHP, MySQL, MongoDB, and frameworks like React, Node.js, and Express.  
-I am proficient with version control tools like Git/GitHub and have hands-on experience in responsive web design, backend API development, and database management.
-
-I believe in **learning by doing** — building real-world projects, experimenting with new technologies, and constantly challenging myself. Outside of coding, I’m an avid reader of self-improvement books, having completed over 7 titles focused on growth and productivity.
-
-**Short-term goal:** Develop my skills as a Cybersecurity Analyst while delivering impactful projects as a Full Stack Developer.  
-**Long-term goal:** Serve as a **Chief Information Security Officer (CISO)**, leading secure and innovative digital transformations.
+## What I do
+- **Build:** new Shopify, WooCommerce and Next.js sites, and rebuilds of sites that are holding a business back.
+- **Maintain:** updates, monitoring, backups and quick fixes, so the website is one less thing to worry about.
+- **Rescue:** sites that are down, hacked or locked out of their hosting, back online with the data intact.
+- **Advertise:** Google Ads with on-page technical SEO and conversion tracking handled alongside.
 
 ---
 
-## 📜 Certifications
-- **Google Cybersecurity Professional Certificate** – [Verify Here](https://www.coursera.org/account/accomplishments/verify/AENBUL9Z8WKH)  
-- **HTML, CSS, and JavaScript for Web Developers** (Johns Hopkins University) – [Verify Here](https://www.coursera.org/account/accomplishments/verify/NHJ5R416NHNG)  
-- **Foundation of Digital Marketing** (United Latino Student Association) – [Verify Here](https://skillshop.exceedlms.com/student/award/iG1eoxs5xfUmshHbRtJy1Nyu)  
-- **Advanced SEO** (Digiskills) – Visit [Digiskills Verification Page](https://digiskills.pk/verify/) and enter **Credential ID:** `8PZCXXHMK`  
+## Client work
+| Project | What changed |
+| --- | --- |
+| **Prime Research** · WooCommerce, Australia | Rebuilt the store, then rescued it with zero data lost when the host shut it down. Monthly revenue up **4.7×** since the relaunch. |
+| **Naqal Afash** · WordPress and Google Ads, Saudi Arabia | From no website to an Arabic-first site and ad campaign, with **286** tap-to-call leads tracked. |
+| **Blennex** · Next.js, Pakistan | Rebuilt a design agency's site in Next.js, scoring **100** for mobile performance on PageSpeed. |
+| **Mobi King** · WordPress, UAE | Found and closed a live security threat, then moved the site to hardened hosting. |
+| **Digital Upscaling** · Next.js, UAE | A premium site for a Dubai marketing agency, from first commit to live in **4 days**. |
+
+Full case studies at **[adnanktechs.com/work](https://adnanktechs.com/work)**.
 
 ---
 
-## 🛠 Tech Stack
-**Languages:**  
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=flat&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-blue?style=flat&logo=css3) ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=flat&logo=javascript) ![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python) ![C++](https://img.shields.io/badge/C++-blue?style=flat&logo=cplusplus) ![PHP](https://img.shields.io/badge/PHP-purple?style=flat&logo=php) ![Assembly](https://img.shields.io/badge/Assembly-grey?style=flat)
+## 🛠 Tech stack
+**Platforms:**
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 
-**Frameworks & Tools:**  
-![React](https://img.shields.io/badge/React-blue?style=flat&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-green?style=flat&logo=node.js) ![Express](https://img.shields.io/badge/Express-grey?style=flat&logo=express) ![Bootstrap](https://img.shields.io/badge/Bootstrap-purple?style=flat&logo=bootstrap) ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat&logo=jasmine)
+**Languages:**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-**Databases:**  
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=flat&logo=mysql) ![MongoDB](https://img.shields.io/badge/MongoDB-green?style=flat&logo=mongodb)
+**Backend and data:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-**Other Skills:**  
-![Git](https://img.shields.io/badge/Git-red?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github) ![SEO](https://img.shields.io/badge/SEO-339933?style=flat) ![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-blue?style=flat)
+**Growth and tracking:**
+![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=flat&logo=googleads&logoColor=white) ![Google Analytics](https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat&logo=googleanalytics&logoColor=white) ![Google Tag Manager](https://img.shields.io/badge/Google%20Tag%20Manager-246FDB?style=flat&logo=googletagmanager&logoColor=white) ![SEO](https://img.shields.io/badge/Technical%20SEO-2F6F4E?style=flat)
 
----
-
-## Featured Projects
-### [Padast – E-Commerce Clothing Store](#)
-A fully dynamic e-commerce clothing store with local storage data handling, AI-generated imagery, and a clean UI.  
-- Built with **HTML, CSS, JavaScript, Jasmine**  
-- Features: Product listings, cart management, checkout simulation  
-- Designed for a smooth, interactive shopping experience  
-
-### [Blennex Design Agency Website](#)
-A responsive full-stack client project with React, Node.js, MongoDB, and Express.  
-- Implemented secure backend functionality  
-- Designed and deployed for a real-world client on Hostinger  
-- Fully responsive, optimized for performance and usability  
+**Tools:**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ---
 
-## GitHub Stats
-![Adnan's GitHub stats](https://vercel.app)  
-![Top Languages](https://vercel.app)  
+## Open source
+- **[Padast](https://github.com/adnanktechs/padast-clothing-brand-website):** an ecommerce clothing store with product listings, cart management and a checkout flow, built in HTML, CSS and JavaScript and tested with Jasmine.
+- **[Cybersecurity labs](https://github.com/adnanktechs/cybersecurity-labs):** hands-on labs and projects from my security training.
+- **[Python scripts and automation](https://github.com/adnanktechs/python-scripts-and-automation)** and **[web development mini projects](https://github.com/adnanktechs/webdevelopment-mini-projects)**.
 
 ---
 
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/adnanktechs/) 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/adnanktechs)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?logo=gmail)](mailto:adnanktechs@gmail.com
+## 🔐 Security and education
+Every site I build is shaped by a security background: **BS Information Technology** (graduating 2027, top 1% of my class) and the Google Cybersecurity Professional Certificate.
+
+### 📜 Certifications
+- **Google Cybersecurity Professional Certificate:** [verify](https://www.coursera.org/account/accomplishments/verify/AENBUL9Z8WKH)
+- **HTML, CSS, and JavaScript for Web Developers** (Johns Hopkins University): [verify](https://www.coursera.org/account/accomplishments/verify/NHJ5R416NHNG)
+- **Foundation of Digital Marketing:** [verify](https://skillshop.exceedlms.com/student/award/iG1eoxs5xfUmshHbRtJy1Nyu)
+- **Advanced SEO** (DigiSkills): enter credential ID `8PZCXXHMK` on the [DigiSkills verification page](https://digiskills.pk/verify/)
+
+---
+
+## GitHub stats
+![Adnan's GitHub contribution streak](https://streak-stats.demolab.com?user=adnanktechs&hide_border=true)
+
+---
+
+## 📫 Let's talk
+[![Website](https://img.shields.io/badge/Website-adnanktechs.com-2F6F4E?style=flat&logo=googlechrome&logoColor=white)](https://adnanktechs.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adnanktechs/)
+[![Email](https://img.shields.io/badge/Email-adnanktechs%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:adnanktechs@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/923208080537)
