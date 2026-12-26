@@ -2,29 +2,29 @@
 
 **IT Professional · Cybersecurity & Full-Stack Development · Blue Team · GRC**
 
-I come from full-stack development, and my focus now is cybersecurity: defending systems (Blue Team) and managing security risk and compliance (GRC). I'm open to junior security roles.
+IT professional focused on Blue Team operations and GRC, with a full-stack development background. Open to junior SOC analyst and GRC analyst roles.
 
-🌐 [adnanktechs.com](https://www.adnanktechs.com) · 🔐 [Security work and labs](https://www.adnanktechs.com/security) · 📍 Pakistan
+🌐 [adnanktechs.com](https://www.adnanktechs.com) · 🔐 [Cybersecurity and GRC portfolio](https://www.adnanktechs.com/security) · 📍 Pakistan
 
 ---
 
-## 🔐 Security
-- **Recover:** bringing websites back after an outage or a lockout, with their data intact.
-- **Fix:** finding and closing security weaknesses on live websites.
-- **Protect:** secure hosting, tested backups, monitoring and controlled access.
-- **Comply:** working with compliance teams and turning their requirements into changes.
+## 🔐 Cybersecurity and GRC
+- **Incident response and recovery:** restoring live websites with their data intact.
+- **Vulnerability remediation:** finding, fixing and retesting weaknesses.
+- **Security hardening and access control:** secure hosting, backups, monitoring and least-privilege access.
+- **Compliance and audit evidence:** turning requirements into documented security controls.
 
 ### Hands-on labs
 All in **[cybersecurity-labs](https://github.com/adnanktechs/cybersecurity-labs)**:
 
 | Area | Lab |
 | --- | --- |
-| Network | [Finding a DNS failure in Wireshark](https://github.com/adnanktechs/cybersecurity-labs/tree/main/dns-failure%20analysis) |
-| Windows | [Shadow copies and ransomware behaviour](https://github.com/adnanktechs/cybersecurity-labs/tree/main/windows-vss-lab) |
-| Windows | [Data hidden in NTFS streams](https://github.com/adnanktechs/cybersecurity-labs/tree/main/Ads_Lab) |
-| Linux | [Security audit toolkit in Bash](https://github.com/adnanktechs/cybersecurity-labs/tree/main/Linux-Security-Audit-Toolkit) |
-| Logs | [Suspicious logins with SQL](https://github.com/adnanktechs/cybersecurity-labs/tree/main/sql-filterring-activity) |
-| GRC | [Security audit and risk assessment](https://github.com/adnanktechs/cybersecurity-labs/tree/main/simulatd-security-audit-and-risk-assessment) |
+| Network | [Network traffic analysis with Wireshark](https://github.com/adnanktechs/cybersecurity-labs/tree/main/dns-failure%20analysis) |
+| Windows | [Ransomware behaviour and MITRE ATT&CK](https://github.com/adnanktechs/cybersecurity-labs/tree/main/windows-vss-lab) |
+| Windows | [Detecting hidden data in NTFS streams](https://github.com/adnanktechs/cybersecurity-labs/tree/main/Ads_Lab) |
+| Linux | [Linux security auditing with Bash](https://github.com/adnanktechs/cybersecurity-labs/tree/main/Linux-Security-Audit-Toolkit) |
+| Logs | [Log analysis with SQL](https://github.com/adnanktechs/cybersecurity-labs/tree/main/sql-filterring-activity) |
+| GRC | [Security audit and risk assessment: NIST CSF, PCI DSS, GDPR](https://github.com/adnanktechs/cybersecurity-labs/tree/main/simulatd-security-audit-and-risk-assessment) |
 
 ---
 
@@ -42,7 +42,7 @@ I build and look after websites and web applications for clients in Australia, S
 
 ---
 
-## 📜 Training and education
+## 📜 Certifications, training and education
 - **Google Cybersecurity Professional Certificate** · [verify](https://coursera.org/verify/professional-cert/MKHKPE5ZIC7W)
 - **Google IT Automation with Python Professional Certificate** · [verify](https://coursera.org/verify/professional-cert/4QN067JZDMW6)
 - **Cyber Security**, KPITB · 144 hours
