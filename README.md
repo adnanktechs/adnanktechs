@@ -2,7 +2,7 @@
 
 **IT Professional · Cybersecurity & Full-Stack Development · Blue Team · GRC**
 
-IT professional focused on Blue Team operations and GRC, with a full-stack development background. Open to junior SOC analyst and GRC analyst roles.
+IT professional focused on Blue Team operations and GRC, with a full-stack development background. Open to SOC analyst and GRC analyst roles.
 
 🌐 [adnanktechs.com](https://www.adnanktechs.com) · 🔐 [Cybersecurity and GRC portfolio](https://www.adnanktechs.com/security) · 📍 Pakistan
 
