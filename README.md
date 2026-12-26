@@ -1,6 +1,6 @@
 # Hi, I'm Adnan Khan 👋
 
-**IT Professional · Cybersecurity & Full-Stack Development · Blue Team · GRC**
+**IT Professional · Cybersecurity, GRC & Full-Stack Development · Blue Team**
 
 IT professional focused on Blue Team operations and GRC, with a full-stack development background. Open to SOC analyst and GRC analyst roles.
 
